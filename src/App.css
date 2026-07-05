@@ -1,0 +1,31 @@
+table {
+            width: 100%;
+            border-collapse: collapse;
+            overflow: hidden;
+            border-radius: 15px;
+        }
+
+        th {
+            background: lightgreen;
+            padding: 18px;
+            font-weight: 600;
+        }
+
+        td {
+            background: #2d6d45;
+            padding: 18px;
+            text-align: center;
+        }
+
+        tr:nth-child(even) td {
+            background: lightgreen;
+        }
+
+        .table-note {
+            background: rgba(0, 0, 0, 0.15);
+            font-style: italic;
+        }
+        tbody tr:hover td {
+            background: green;
+            transition: .3s;
+        }
